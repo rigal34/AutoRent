@@ -790,10 +790,6 @@ Validation complète du code HTML via le [W3C Markup Validator](https://validato
 
 **Résultat :**
 
-####  COMPTE ADMINISTRATEUR :
-- Email: eros@gmail.com
-- Rôle: ROLE_ADMIN
-- Accès: /admin (après connexion)
 ##  Mise en ligne avec ngrok (Démonstration temporaire)
 
 Pour exposer temporairement l'application en ligne à des fins de démonstration :
